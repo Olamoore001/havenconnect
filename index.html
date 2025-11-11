@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HavenConnect | Luxury Real Estate</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="#" class="logo">Haven<span>Connect</span></a>
+          <ul class="nav-links">
+            <li><a href="#" data-page="home">Home</a></li>
+            <li><a href="#" data-page="properties">Properties</a></li>
+            <li><a href="#" data-page="consultation">Consultation</a></li>
+            <li><a href="#" data-page="about">About</a></li>
+            <li><a href="#" data-page="contact">Contact</a></li>
+            <li><a href="#" data-page="blog">Blog</a></li>
+          </ul>
+          <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="carousel">
+          <div class="carousel-slide carousel-slide-1 active"></div>
+          <div class="carousel-slide carousel-slide-2"></div>
+          <div class="carousel-slide carousel-slide-3"></div>
+
+          <div class="hero-content">
+            <h1>Find Your Perfect Haven</h1>
+            <p>
+              Luxury properties in prime locations with personalized service
+              from our expert real estate team.
+            </p>
+            <div class="hero-btns">
+              <a href="#" class="btn btn-primary" data-page="consultation"
+                >Book Consultation</a
+              >
+              <a
+                href="#"
+                class="btn btn-outline"
+                style="color: white"
+                data-page="properties"
+                >View Listings</a
+              >
+            </div>
+          </div>
+
+          <div class="carousel-indicators">
+            <div class="indicator active" data-slide="0"></div>
+            <div class="indicator" data-slide="1"></div>
+            <div class="indicator" data-slide="2"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search Bar -->
+      <section class="section-light">
+        <div class="container">
+          <div class="search-bar">
+            <form class="search-form">
+              <div class="form-group">
+                <label for="search-type">I'm looking to</label>
+                <select id="search-type" class="form-control">
+                  <option value="buy">Buy</option>
+                  <option value="rent">Rent</option>
+                  <option value="sell">Sell</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="search-location">Location</label>
+                <input
+                  type="text"
+                  id="search-location"
+                  class="form-control"
+                  placeholder="Enter city or neighborhood"
+                />
+              </div>
+              <div class="form-group">
+                <label>&nbsp;</label>
+                <button type="submit" class="btn btn-primary">
+                  Search Properties
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Properties -->
+      <section class="section-gray">
+        <div class="container">
+          <h2>Featured Properties</h2>
+          <div class="properties-grid">
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80"
+                alt="Modern Villa"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$2,450,000</div>
+                <h3>Modern Villa in Beverly Hills</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Beverly Hills, CA</span>
+                </div>
+                <div class="property-type">Villa • 5 Beds • 4 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2065&q=80"
+                alt="Luxury Apartment"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$1,850,000</div>
+                <h3>Luxury Apartment in Manhattan</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Manhattan, NY</span>
+                </div>
+                <div class="property-type">Apartment • 3 Beds • 3 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Waterfront Property"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$3,200,000</div>
+                <h3>Waterfront Estate in Miami</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Miami, FL</span>
+                </div>
+                <div class="property-type">Estate • 6 Beds • 5 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="text-center" style="margin-top: 3rem">
+            <a href="#" class="btn btn-primary" data-page="properties"
+              >View All Properties</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- About Preview -->
+      <section class="section-light">
+        <div class="container">
+          <div class="about-container">
+            <div class="about-img">
+              <img
+                src="Professional_Profile_Picture_In_Suit.png"
+                alt="Real Estate Agent"
+              />
+            </div>
+            <div class="about-content">
+              <h2>Meet Akinsanya Daniel</h2>
+              <p>
+                With over 15 years of experience in luxury real estate,Daniel
+                has established himself as one of the top agents in the
+                industry. His dedication to client service and market expertise
+                ensures you find the perfect property.
+              </p>
+              <div class="about-stats">
+                <div class="stat">
+                  <div class="stat-number">500+</div>
+                  <div class="stat-text">Properties Sold</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">$1.2B</div>
+                  <div class="stat-text">Total Sales</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">15+</div>
+                  <div class="stat-text">Years Experience</div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-page="about"
+                >Learn More</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section-gray">
+        <div class="container">
+          <h2>Client Testimonials</h2>
+          <div class="testimonials-container">
+            <div class="testimonial">
+              <p class="testimonial-text">
+                Daniel made the entire home buying process seamless. His
+                attention to detail and negotiation skills helped us secure our
+                dream home at a great price. We couldn't be happier!
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="https://randomuser.me/api/portraits/women/32.jpg"
+                  alt="Client"
+                  class="author-avatar"
+                />
+                <div class="author-info">
+                  <h4>Jennifer Martinez</h4>
+                  <p>Home Buyer</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <p class="testimonial-text">
+                Working with Daniel was an absolute pleasure. He sold our
+                property in record time and for above asking price. His
+                marketing strategy and professional network are exceptional.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="https://randomuser.me/api/portraits/men/54.jpg"
+                  alt="Client"
+                  class="author-avatar"
+                />
+                <div class="author-info">
+                  <h4>Robert Wilson</h4>
+                  <p>Home Seller</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="section-light">
+        <div class="container">
+          <div class="text-center">
+            <h2>Ready to Find Your Dream Home?</h2>
+            <p>
+              Contact us today for a personalized consultation and let us help
+              you find the perfect property.
+            </p>
+            <a href="#" class="btn btn-primary" data-page="contact"
+              >Contact Me</a
+            >
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Properties Page -->
+    <div id="properties" class="page">
+      <section class="section-light" style="padding-top: 8rem">
+        <div class="container">
+          <h2>Our Property Portfolio</h2>
+
+          <!-- Filters -->
+          <div class="search-bar" style="margin-bottom: 3rem">
+            <form class="search-form">
+              <div class="form-group">
+                <label for="property-type">Property Type</label>
+                <select id="property-type" class="form-control">
+                  <option value="all">All Types</option>
+                  <option value="house">House</option>
+                  <option value="apartment">Apartment</option>
+                  <option value="villa">Villa</option>
+                  <option value="condo">Condo</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="transaction-type">Transaction Type</label>
+                <select id="transaction-type" class="form-control">
+                  <option value="all">Buy or Rent</option>
+                  <option value="buy">Buy</option>
+                  <option value="rent">Rent</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="price-range">Price Range</label>
+                <select id="price-range" class="form-control">
+                  <option value="all">Any Price</option>
+                  <option value="0-500000">Up to $500,000</option>
+                  <option value="500000-1000000">$500,000 - $1,000,000</option>
+                  <option value="1000000-2000000">
+                    $1,000,000 - $2,000,000
+                  </option>
+                  <option value="2000000+">$2,000,000+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>&nbsp;</label>
+                <button type="submit" class="btn btn-primary">
+                  Apply Filters
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Property Grid -->
+          <div class="properties-grid">
+            <!-- Property cards would be dynamically loaded here -->
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Luxury Condo"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$1,250,000</div>
+                <h3>Luxury Condo with City Views</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Chicago, IL</span>
+                </div>
+                <div class="property-type">Condo • 2 Beds • 2 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="e339-22204-suncrest-town-homes_view_2-(thd)_m.webp"
+                alt="Modern Townhouse"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$950,000</div>
+                <h3>Modern Townhouse in Prime Location</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Seattle, WA</span>
+                </div>
+                <div class="property-type">Townhouse • 3 Beds • 2.5 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2092&q=80"
+                alt="Penthouse Suite"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$3,750,000</div>
+                <h3>Penthouse with Panoramic Views</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>San Francisco, CA</span>
+                </div>
+                <div class="property-type">Penthouse • 4 Beds • 4 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2075&q=80"
+                alt="Suburban Family Home"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$675,000</div>
+                <h3>Spacious Family Home in Suburbs</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Austin, TX</span>
+                </div>
+                <div class="property-type">House • 4 Beds • 3 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Lakeside Retreat"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$1,850,000</div>
+                <h3>Lakeside Retreat with Private Dock</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Lake Tahoe, CA</span>
+                </div>
+                <div class="property-type">House • 5 Beds • 4 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Urban Loft"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div class="property-price">$1,100,000</div>
+                <h3>Industrial Chic Urban Loft</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Portland, OR</span>
+                </div>
+                <div class="property-type">Loft • 2 Beds • 2 Baths</div>
+                <a href="#" class="btn btn-outline" style="margin-top: 1rem"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 3rem">
+            <button class="btn btn-primary">Load More Properties</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Consultation Page -->
+    <div id="consultation" class="page">
+      <section class="section-light" style="padding-top: 8rem">
+        <div class="container">
+          <h2>Book a Consultation</h2>
+          <p class="text-center" style="max-width: 700px; margin: 0 auto 3rem">
+            Schedule a personalized consultation to discuss your real estate
+            needs. Choose between virtual or in-person meetings.
+          </p>
+
+          <div class="contact-container">
+            <div class="contact-form">
+              <form id="consultation-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="consult-name">Full Name *</label>
+                    <input
+                      type="text"
+                      id="consult-name"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="consult-email">Email Address *</label>
+                    <input
+                      type="email"
+                      id="consult-email"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="consult-phone">Phone Number *</label>
+                    <input
+                      type="tel"
+                      id="consult-phone"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="consult-date">Preferred Date *</label>
+                    <input
+                      type="date"
+                      id="consult-date"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Consultation Type *</label>
+                  <div style="display: flex; gap: 1rem; margin-top: 0.5rem">
+                    <label
+                      style="display: flex; align-items: center; gap: 0.5rem"
+                    >
+                      <input
+                        type="radio"
+                        name="consult-type"
+                        value="virtual"
+                        checked
+                      />
+                      Virtual Meeting
+                    </label>
+                    <label
+                      style="display: flex; align-items: center; gap: 0.5rem"
+                    >
+                      <input
+                        type="radio"
+                        name="consult-type"
+                        value="in-person"
+                      />
+                      In-Person Meeting
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="consult-message">Message</label>
+                  <textarea
+                    id="consult-message"
+                    class="form-control"
+                    placeholder="Tell us about your real estate needs..."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                  Book Consultation
+                </button>
+              </form>
+            </div>
+
+            <div>
+              <h3>Why Schedule a Consultation?</h3>
+              <p>
+                Our personalized consultations help us understand your unique
+                needs and preferences, allowing us to provide tailored
+                recommendations and strategies.
+              </p>
+
+              <ul style="margin: 2rem 0">
+                <li
+                  style="
+                    margin-bottom: 1rem;
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 0.5rem;
+                  "
+                >
+                  <i class="fas fa-check" style="color: var(--gold)"></i>
+                  <span>Get expert market insights</span>
+                </li>
+                <li
+                  style="
+                    margin-bottom: 1rem;
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 0.5rem;
+                  "
+                >
+                  <i class="fas fa-check" style="color: var(--gold)"></i>
+                  <span>Discuss your budget and financing options</span>
+                </li>
+                <li
+                  style="
+                    margin-bottom: 1rem;
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 0.5rem;
+                  "
+                >
+                  <i class="fas fa-check" style="color: var(--gold)"></i>
+                  <span
+                    >Learn about neighborhoods that match your lifestyle</span
+                  >
+                </li>
+                <li
+                  style="
+                    margin-bottom: 1rem;
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 0.5rem;
+                  "
+                >
+                  <i class="fas fa-check" style="color: var(--gold)"></i>
+                  <span>Develop a customized property search strategy</span>
+                </li>
+              </ul>
+
+              <div
+                style="
+                  background-color: var(--light-gray);
+                  padding: 1.5rem;
+                  border-radius: var(--border-radius);
+                "
+              >
+                <h4>Contact Information</h4>
+                <p>
+                  <i class="fas fa-phone" style="margin-right: 0.5rem"></i>
+                  +2349041503709
+                </p>
+                <p>
+                  <i class="fas fa-envelope" style="margin-right: 0.5rem"></i>
+                  daniel@havenconnect.com
+                </p>
+                <p>
+                  <i
+                    class="fas fa-map-marker-alt"
+                    style="margin-right: 0.5rem"
+                  ></i>
+                  Ago Iwoye,Ogun state,Nigeria
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+      <section class="section-light" style="padding-top: 8rem">
+        <div class="container">
+          <div class="about-container">
+            <div class="about-img">
+              <img
+                src="Professional_Profile_Picture_In_Suit.png"
+                alt="Daniel"
+              />
+            </div>
+            <div class="about-content">
+              <h2>About Akinsanya Daniel</h2>
+              <p>
+                With over 15 years of experience in the luxury real estate
+                market, Daniel has built a reputation for excellence, integrity,
+                and results. His deep understanding of market trends and
+                dedication to client service have made him one of the most
+                sought-after agents in the industry.
+              </p>
+              <p>
+                Daniel's approach is personalized and strategic, ensuring that
+                each client receives tailored advice and representation. Whether
+                you're buying, selling, or investing, Daniel provides the
+                expertise and guidance needed to navigate the complex real
+                estate landscape.
+              </p>
+
+              <div class="about-stats">
+                <div class="stat">
+                  <div class="stat-number">500+</div>
+                  <div class="stat-text">Properties Sold</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">$1.2B</div>
+                  <div class="stat-text">Total Sales</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">15+</div>
+                  <div class="stat-text">Years Experience</div>
+                </div>
+              </div>
+
+              <a href="#" class="btn btn-primary" data-page="consultation"
+                >Book a Consultation</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-gray">
+        <div class="container">
+          <h2>My Mission & Values</h2>
+          <div class="about-container">
+            <div>
+              <h3>Client-First Approach</h3>
+              <p>
+                My primary goal is to understand and fulfill your unique real
+                estate needs. I believe in building long-term relationships
+                based on trust, transparency, and exceptional service.
+              </p>
+
+              <h3>Market Expertise</h3>
+              <p>
+                With extensive knowledge of local markets and trends, I provide
+                valuable insights and strategic advice to help you make informed
+                decisions.
+              </p>
+            </div>
+            <div>
+              <h3>Negotiation Excellence</h3>
+              <p>
+                I am a skilled negotiator who will advocate fiercely on your
+                behalf to secure the best possible terms, whether you're buying
+                or selling.
+              </p>
+
+              <h3>Luxury Marketing</h3>
+              <p>
+                For sellers, I employ innovative marketing strategies to
+                showcase your property to the right audience, maximizing
+                exposure and value.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light">
+        <div class="container">
+          <h2>Certifications & Awards</h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+              gap: 7rem;
+            "
+          >
+            <div style="text-align: center">
+              <div
+                style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem"
+              >
+                <i class="fas fa-award"></i>
+              </div>
+              <h3>Top Producer Award</h3>
+              <p>Luxury Real Estate Association (2020-2023)</p>
+            </div>
+
+            <div style="text-align: center">
+              <div
+                style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem"
+              >
+                <i class="fas fa-medal"></i>
+              </div>
+              <h3>Certified Luxury Home Marketing Specialist</h3>
+              <p>Institute for Luxury Home Marketing</p>
+            </div>
+
+            <div style="text-align: center">
+              <div
+                style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem"
+              >
+                <i class="fas fa-trophy"></i>
+              </div>
+              <h3>Platinum Circle of Excellence</h3>
+              <p>National Association of Realtors (2018-2022)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+      <section class="section-light" style="padding-top: 8rem">
+        <div class="container">
+          <h2>Get In Touch</h2>
+          <p class="text-center" style="max-width: 700px; margin: 0 auto 3rem">
+            Reach out to discuss your real estate needs. I'm here to help you
+            find your perfect property or maximize the value of your current
+            home.
+          </p>
+
+          <div class="contact-container">
+            <div class="contact-form">
+              <form id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-name">Full Name *</label>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-email">Email Address *</label>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input
+                    type="text"
+                    id="contact-subject"
+                    class="form-control"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Message *</label>
+                  <textarea
+                    id="contact-message"
+                    class="form-control"
+                    required
+                    placeholder="How can I help you?"
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                  Send Message
+                </button>
+              </form>
+            </div>
+
+            <div>
+              <h3>Contact Information</h3>
+              <p>
+                Feel free to reach out through any of these channels. I
+                typically respond within 24 hours.
+              </p>
+
+              <div style="margin: 2rem 0">
+                <div
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                  "
+                >
+                  <i
+                    class="fas fa-map-marker-alt"
+                    style="
+                      color: var(--gold);
+                      font-size: 1.2rem;
+                      margin-top: 0.2rem;
+                    "
+                  ></i>
+                  <div>
+                    <h4>Office Address</h4>
+                    <p>Ago Iwoye,Ogunstate<br />Nigeria</p>
+                  </div>
+                </div>
+
+                <div
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                  "
+                >
+                  <i
+                    class="fas fa-phone"
+                    style="
+                      color: var(--gold);
+                      font-size: 1.2rem;
+                      margin-top: 0.2rem;
+                    "
+                  ></i>
+                  <div>
+                    <h4>Phone</h4>
+                    <p>+2349041503709</p>
+                  </div>
+                </div>
+
+                <div
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                  "
+                >
+                  <i
+                    class="fas fa-envelope"
+                    style="
+                      color: var(--gold);
+                      font-size: 1.2rem;
+                      margin-top: 0.2rem;
+                    "
+                  ></i>
+                  <div>
+                    <h4>Email</h4>
+                    <p>daniel@havenconnect.com</p>
+                  </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 1rem">
+                  <i
+                    class="fas fa-clock"
+                    style="
+                      color: var(--gold);
+                      font-size: 1.2rem;
+                      margin-top: 0.2rem;
+                    "
+                  ></i>
+                  <div>
+                    <h4>Office Hours</h4>
+                    <p>
+                      Monday - Friday: 9am - 6pm<br />Saturday: 10am - 4pm<br />Sunday:
+                      By appointment only
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-gray" style="padding-top: 0">
+        <div class="container">
+          <div class="map-container">
+            <div class="map-placeholder">
+              <div style="text-align: center">
+                <i
+                  class="fas fa-map-marked-alt"
+                  style="
+                    font-size: 3rem;
+                    margin-bottom: 1rem;
+                    color: var(--dark-gray);
+                  "
+                ></i>
+                <p>Interactive Google Map Would Appear Here</p>
+              </div>
+            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31684.63633830301!2d3.896372745375757!3d6.940747707331564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1039705220306be7%3A0x5ce33be6c95a980b!2sAgo-Iwoye%2C%20Ogun%20State!5e0!3m2!1sen!2sng!4v1762266801915!5m2!1sen!2sng"
+              width="1200"
+              height="600"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Blog Page -->
+    <div id="blog" class="page">
+      <section class="section-light" style="padding-top: 8rem">
+        <div class="container">
+          <h2>Real Estate Insights</h2>
+          <p class="text-center" style="max-width: 700px; margin: 0 auto 3rem">
+            Stay informed with the latest market trends, buying and selling
+            tips, and neighborhood spotlights.
+          </p>
+
+          <div class="properties-grid">
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80"
+                alt="Market Trends"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div
+                  style="
+                    display: inline-block;
+                    background-color: var(--gold);
+                    color: white;
+                    padding: 0.3rem 0.8rem;
+                    border-radius: 50px;
+                    font-size: 0.8rem;
+                    margin-bottom: 1rem;
+                  "
+                >
+                  Market Analysis
+                </div>
+                <h3>2023 Luxury Real Estate Market Outlook</h3>
+                <p>
+                  An in-depth analysis of current trends and predictions for the
+                  luxury real estate market in the coming year.
+                </p>
+                <a href="#" class="btn btn-outline">Read More</a>
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Home Staging"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div
+                  style="
+                    display: inline-block;
+                    background-color: var(--navy);
+                    color: white;
+                    padding: 0.3rem 0.8rem;
+                    border-radius: 50px;
+                    font-size: 0.8rem;
+                    margin-bottom: 1rem;
+                  "
+                >
+                  Selling Tips
+                </div>
+                <h3>Top 5 Home Staging Tips to Sell Faster</h3>
+                <p>
+                  Professional staging techniques that can help your property
+                  stand out and sell more quickly in any market.
+                </p>
+                <a href="#" class="btn btn-outline">Read More</a>
+              </div>
+            </div>
+
+            <div class="property-card">
+              <img
+                src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                alt="Neighborhood Guide"
+                class="property-img"
+              />
+              <div class="property-content">
+                <div
+                  style="
+                    display: inline-block;
+                    background-color: var(--gold);
+                    color: white;
+                    padding: 0.3rem 0.8rem;
+                    border-radius: 50px;
+                    font-size: 0.8rem;
+                    margin-bottom: 1rem;
+                  "
+                >
+                  Neighborhood Guide
+                </div>
+                <h3>Beverly Hills: A Neighborhood Deep Dive</h3>
+                <p>
+                  Explore what makes Beverly Hills one of the most desirable
+                  locations for luxury real estate investments.
+                </p>
+                <a href="#" class="btn btn-outline">Read More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 3rem">
+            <button class="btn btn-primary">View All Articles</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>HavenConnect</h3>
+            <p>
+              Your trusted partner in luxury real estate. We connect you with
+              exceptional properties and provide personalized service throughout
+              your real estate journey.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <a href="#" data-page="home">Home</a>
+            <a href="#" data-page="properties">Properties</a>
+            <a href="#" data-page="consultation">Book Consultation</a>
+            <a href="#" data-page="about">About</a>
+            <a href="#" data-page="contact">Contact</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Ago Iwoye,Ogunstate Nigeria
+            </p>
+            <p><i class="fas fa-phone"></i> +2349041503709</p>
+            <p><i class="fas fa-envelope"></i> daniel@havenconnect.com</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>
+              Subscribe to receive market updates and new property listings.
+            </p>
+            <form style="margin-top: 1rem">
+              <input
+                type="email"
+                placeholder="Your email"
+                style="
+                  width: 100%;
+                  padding: 0.8rem;
+                  border: none;
+                  border-radius: var(--border-radius);
+                  margin-bottom: 0.5rem;
+                "
+              />
+              <button
+                type="submit"
+                class="btn btn-secondary"
+                style="width: 100%"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy;HavenConnect. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/2349041503709" class="whatsapp-btn" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+      const navLinks = document.querySelector(".nav-links");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        mobileMenuBtn.innerHTML = navLinks.classList.contains("active")
+          ? '<i class="fas fa-times"></i>'
+          : '<i class="fas fa-bars"></i>';
+      });
+
+      // Page Navigation
+      const pageLinks = document.querySelectorAll("[data-page]");
+      const pages = document.querySelectorAll(".page");
+
+      pageLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const targetPage = link.getAttribute("data-page");
+
+          // Hide all pages
+          pages.forEach((page) => {
+            page.classList.remove("active");
+          });
+
+          // Show target page
+          document.getElementById(targetPage).classList.add("active");
+
+          // Close mobile menu if open
+          navLinks.classList.remove("active");
+          mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+
+          // Scroll to top
+          window.scrollTo(0, 0);
+        });
+      });
+
+      // Hero Carousel
+      const carouselSlides = document.querySelectorAll(".carousel-slide");
+      const indicators = document.querySelectorAll(".indicator");
+      let currentSlide = 0;
+
+      function showSlide(n) {
+        carouselSlides.forEach((slide) => slide.classList.remove("active"));
+        indicators.forEach((indicator) => indicator.classList.remove("active"));
+
+        currentSlide = (n + carouselSlides.length) % carouselSlides.length;
+
+        carouselSlides[currentSlide].classList.add("active");
+        indicators[currentSlide].classList.add("active");
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      // Auto advance slides
+      setInterval(nextSlide, 5000);
+
+      // Indicator click events
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener("click", () => {
+          showSlide(index);
+        });
+      });
+
+      // Form submissions
+      const forms = document.querySelectorAll("form");
+      forms.forEach((form) => {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          alert("Thank you for your submission! We will contact you soon.");
+          form.reset();
+        });
+      });
+
+      // Navbar scroll effect
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 100) {
+          header.style.padding = "0.5rem 0";
+          header.style.boxShadow = "0 5px 15px rgba(0, 0, 0, 0.1)";
+        } else {
+          header.style.padding = "0";
+          header.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.1)";
+        }
+      });
+    </script>
+  </body>
+</html>
